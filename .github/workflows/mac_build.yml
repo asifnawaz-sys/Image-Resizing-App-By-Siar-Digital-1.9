@@ -1,0 +1,30 @@
+name: Build MacOS App
+on: [push]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install Dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install pyinstaller
+
+      - name: Create .app File
+        # Is line mein image_resizer.py wahi hai jo aapki file ka naam hai
+        run: |
+          pyinstaller --onefile --windowed --name "SiarDigital_ImageResizer" image_resizer.py
+
+      - name: Upload Finished App
+        uses: actions/upload-artifact@v4
+        with:
+          name: MacOS_App_File
+          path: dist/SiarDigital_ImageResizer.app
