@@ -1,0 +1,25 @@
+# ── REQUIRED (app won't run without these) ───────────────────────────────────
+customtkinter>=5.2.2
+Pillow>=10.0.0
+
+# ── OPTIONAL AI / Power Libraries ────────────────────────────────────────────
+# Install any/all of these to unlock AI features.
+# The app runs perfectly without them — features degrade gracefully.
+
+# OpenCV — face detection, GrabCut body extraction, saliency
+opencv-python>=4.8.0
+
+# YOLOv8 — deep object detection (downloads ~6 MB model on first use)
+ultralytics>=8.0.0
+
+# rembg — AI background / watermark removal
+rembg>=2.0.50
+
+# MediaPipe — additional segmentation
+mediapipe>=0.10.0
+
+# openpyxl — Excel audit report generation
+openpyxl>=3.1.0
+
+# psutil — memory monitoring (optional)
+psutil>=5.9.0

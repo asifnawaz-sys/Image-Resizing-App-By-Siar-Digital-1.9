@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.spec
+*.egg-info/
+.DS_Store
+*.log
+Launch_Siar_Resizer.command
+yolov8n.pt
